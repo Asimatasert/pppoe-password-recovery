@@ -51,7 +51,7 @@ read -p "[?] Fiber kullanıcı adınızı girin (örnek: abcdefg@fiber): " USERN
 echo "\"$USERNAME\" * \"\"" >> /etc/ppp/pap-secrets
 
 touch /var/log/pppoe-server-log
-chmod 0774 /var/log/pppoe-server-log
+chmod 0600 /var/log/pppoe-server-log
 
 # Ağ arayüzü tespiti
 echo "[*] Ethernet arayüzleri tespit ediliyor..."
